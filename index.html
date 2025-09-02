@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huevos Doñihue - Avícola Galdacano </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7f3e8;
+        }
+        h1, h2, h3 {
+            font-family: 'Merriweather', serif;
+        }
+        .text-shadow-custom {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero-background {
+            background-image: url('recursos/molino y furgones.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#hero" class="flex items-center text-2xl font-bold text-[#784d14]">
+                <img src="recursos/logonuevofinal.png" alt="Avícola Galdacano Logo" class="h-10">
+            </a>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+            <!-- Desktop Navigation -->
+            <ul id="desktop-menu" class="hidden md:flex space-x-6 text-gray-700 font-semibold">
+                <li><a href="#about" class="hover:text-[#a06d2c] transition-colors">Nuestra Historia</a></li>
+                <li><a href="#calidad" class="hover:text-[#a06d2c] transition-colors">Calidad</a></li>
+                <li><a href="#whyus" class="hover:text-[#a06d2c] transition-colors">La Diferencia</a></li>
+                <li><a href="#products" class="hover:text-[#a06d2c] transition-colors">Productos</a></li>
+                <li><a href="#find-us" class="hover:text-[#a06d2c] transition-colors">Encuéntranos</a></li>
+                <li><a href="#testimonios" class="hover:text-[#a06d2c] transition-colors">Testimonios</a></li>
+                <li><a href="#contact" class="hover:text-[#a06d2c] transition-colors">Contacto</a></li>
+            </ul>
+        </nav>
+        <!-- Mobile Navigation Menu (Hidden by default) -->
+        <ul id="mobile-menu" class="hidden flex-col items-center bg-white/90 backdrop-blur-md w-full py-4 text-gray-700 font-semibold md:hidden">
+                <li><a href="#about" class="block py-2 hover:text-[#a06d2c] transition-colors">Nuestra Historia</a></li>
+                <li><a href="#calidad" class="block py-2 hover:text-[#a06d2c] transition-colors">Calidad</a></li>
+                <li><a href="#whyus" class="block py-2 hover:text-[#a06d2c] transition-colors">La Diferencia</a></li>
+                <li><a href="#products" class="block py-2 hover:text-[#a06d2c] transition-colors">Productos</a></li>
+                <li><a href="#find-us" class="block py-2 hover:text-[#a06d2c] transition-colors">Encuéntranos</a></li>
+                <li><a href="#testimonios" class="block py-2 hover:text-[#a06d2c] transition-colors">Testimonios</a></li>
+                <li><a href="#contact" class="block py-2 hover:text-[#a06d2c] transition-colors">Contacto</a></li>
+        </ul>
+    </header>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center text-center p-6 sm:p-10 pt-20">
+        <div class="hero-background"></div>
+        <div class="relative bg-white/70 backdrop-blur-sm p-8 sm:p-12 rounded-2xl shadow-xl max-w-2xl mx-auto">
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-[#784d14] mb-4 leading-tight text-shadow-custom">Huevos de Calidad de Nuestra Granja a Tu Negocio</h1>
+            <p class="text-xl sm:text-2xl font-medium text-gray-700 mb-8">Décadas de experiencia y pasión por la perfección, entregando huevos de la más alta calidad a restaurantes, panaderías y servicios de alimentos.</p>
+            <a href="#contact" class="inline-block bg-[#a06d2c] hover:bg-[#855c27] text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">Solicitar Presupuesto</a>
+        </div>
+    </section>
+
+    <!-- Sección de "Nuestra Historia" -->
+    <section id="about" class="py-16 bg-white px-6 sm:px-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-4">Nuestra Historia: Un Legado de Calidad</h2>
+            <p class="text-lg text-gray-600 mb-8">Durante más de 60 años, nuestra granja familiar se ha dedicado a prácticas de agricultura sostenibles y al bienestar de nuestras gallinas. Este compromiso arraigado es nuestro ingrediente secreto, asegurando que cada huevo que entregamos sea un testimonio de nuestra calidad y cuidado. No somos solo productores; somos guardianes de una tradición que pone la pureza y la excelencia en primer lugar.</p>
+        </div>
+    </section>
+
+    <!-- Carrusel 1 -->
+    <section class="w-full bg-white py-12 px-6 sm:px-10">
+        <div class="max-w-6xl mx-auto relative">
+            <div id="carousel-container-1" class="overflow-hidden rounded-xl shadow-xl">
+                <div id="carousel-inner-1" class="flex transition-transform duration-500 ease-in-out">
+                    <!-- Diapositiva 1: Imagen -->
+                    <div class="min-w-full"><img src="recursos/molinosolo.png" alt="Furgón de entrega de huevos" class="w-full h-auto object-cover"></div>
+                    <!-- Diapositiva 2: Imagen -->
+                    <div class="min-w-full"><img src="recursos/local-donihue.jpg" alt="Antiguo logo de la granja" class="w-full h-auto object-cover"></div>
+                    <!-- Diapositiva 3: Imagen -->
+                    <div class="min-w-full"><img src="recursos/local2.jpg" alt="Gallinas de libre pastoreo" class="w-full h-auto object-cover"></div>
+                </div>
+            </div>
+            <!-- Botones de navegación -->
+            <button id="prev-btn-1" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md opacity-75 hover:opacity-100 transition-opacity">
+                <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button id="next-btn-1" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md opacity-75 hover:opacity-100 transition-opacity">
+                <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección de "Calidad en nuestro proceso" -->
+    <section id="calidad" class="py-16 bg-[#f7f3e8] px-6 sm:px-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-4">Calidad en nuestro proceso</h2>
+            <p class="text-lg text-gray-600 mb-8">Nuestras gallinas son alimentadas con granos de origen 100% natural, garantizando huevos nutritivos y saludables. Nos centramos en el bienestar animal y los estándares de calidad para llevar a tu negocio lo mejor de nuestra granja.</p>
+        </div>
+    </section>
+
+    <!-- Carrusel 2 -->
+    <section class="w-full bg-white py-12 px-6 sm:px-10">
+        <div class="max-w-6xl mx-auto relative">
+            <div id="carousel-container-2" class="overflow-hidden rounded-xl shadow-xl">
+                <div id="carousel-inner-2" class="flex transition-transform duration-500 ease-in-out">
+                    <!-- Diapositiva 1: Imagen -->
+                    <div class="min-w-full"><img src="recursos/s1.jpeg" alt="Detalle de huevos frescos" class="w-full h-auto object-cover"></div>
+                    <!-- Diapositiva 2: Imagen -->
+                    <div class="min-w-full"><img src="recursos/s0.jpeg" alt="Granja con gallinas" class="w-full h-auto object-cover"></div>
+                    <!-- Diapositiva 3: Imagen -->
+                    <div class="min-w-full"><img src="recursos/s3.jpeg" alt="Granos para alimento" class="w-full h-auto object-cover"></div>
+                </div>
+            </div>
+            <!-- Botones de navegación -->
+            <button id="prev-btn-2" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md opacity-75 hover:opacity-100 transition-opacity">
+                <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button id="next-btn-2" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md opacity-75 hover:opacity-100 transition-opacity">
+                <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+        </div>
+    </section>
+
+    <section id="whyus" class="py-16 bg-white px-6 sm:px-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-8">La Diferencia Avícola Galdacano</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                <div class="flex flex-col items-center text-center p-4 bg-[#f7f3e8] rounded-xl shadow-sm">
+                    <img src="recursos/molino y furgones.jpg" alt="Furgones de entrega" class="rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Suministro y Logística Confiables</h3>
+                    <p class="text-gray-600">Nuestra flota dedicada asegura entregas oportunas y consistentes, garantizando que siempre tengas el producto más fresco.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-4 bg-[#f7f3e8] rounded-xl shadow-sm">
+                    <img src="recursos/donihuegallinas.png" alt="Edificio de la granja" class="rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Prácticas de Granja Auténticas</h3>
+                    <p class="text-gray-600">Mantenemos los más altos estándares de cuidado y prácticas éticas, una tradición transmitida por generaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-16 px-6 sm:px-10 bg-[#f7f3e8]">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-10">Nuestra Línea de Productos Premium</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center hover:shadow-2xl transition-shadow duration-300">
+                    <img src="recursos/bandejas-blanco.jpg" alt="Cajas de huevos" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-[#784d14] mb-2">Huevos de Campo Frescos</h3>
+                    <p class="text-gray-600 text-center">Provenientes de nuestras gallinas de libre pastoreo, estos huevos son conocidos por sus yemas ricas y sabor robusto. Perfectos para recetas gourmet.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center hover:shadow-2xl transition-shadow duration-300">
+                    <img src="recursos/donihuegallinas.png" alt="Gallinas de libre pastoreo" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-[#784d14] mb-2">Huevos Blancos</h3>
+                    <p class="text-gray-600 text-center">Un elemento básico para cualquier cocina comercial, nuestros huevos de gallina libre ofrecen calidad constante y rendimiento confiable.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center hover:shadow-2xl transition-shadow duration-300">
+                    <img src="recursos/historia-3.jpg" alt="Pollitos orgánicos" class="rounded-lg mb-4">
+                    <h3 class="text-2xl font-semibold text-[#784d14] mb-2">Huevos Orgánicos Certificados</h3>
+                    <p class="text-gray-600 text-center">Para negocios que priorizan ingredientes orgánicos, nuestros huevos certificados son la elección ideal, ofreciendo un sabor y una calidad superiores.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección "Encuéntranos" -->
+    <section id="find-us" class="py-16 bg-[#f7f3e8] px-6 sm:px-10">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-4">Encuéntranos</h2>
+            <p class="text-lg text-gray-600 mb-8">Visítanos y lleva la frescura del campo a tu casa.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Sucursal Doñihue -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-[#784d14] mb-2">Casa Matriz Doñihue</h3>
+                    <p class="text-sm text-gray-600 mb-4">Camino S/N Paradero 5, Doñihue<br>(+56) 72 2466056 - (+56) 72 2462686</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.968853757304!2d-71.12154698485293!3d-33.80556688069352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x966373b7d15b2e97%3A0xc3f8375e890c299c!2sAv%C3%ADcola%20Galdacano%20Do%C3%B1ihue!5e0!3m2!1ses-419!2scl!4v1677610000000!5m2!1ses-419!2scl" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg mb-4"></iframe>
+                    <a href="https://www.google.com/maps/place/Avicola+Galdacano/@-34.2225222,-70.9416232,17z/data=!3m1!4b1!4m6!3m5!1s0x96636f7b5a554659:0xb68cf446b148039a!8m2!3d-34.2225267!4d-70.9390483!16s%2Fg%2F11ghpc34v7?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="block bg-[#a06d2c] hover:bg-[#855c27] text-white font-bold py-2 px-4 rounded-full transition-colors duration-300">Cómo llegar (Google Maps)</a>
+                </div>
+                <!-- Sucursal Rancagua -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-2xl font-bold text-[#784d14] mb-2">Sucursal Rancagua</h3>
+                    <p class="text-sm text-gray-600 mb-4">C. Pintor Gustavo Cabello Olguin 784, Rancagua<br>(+56) 72 2466056</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3291.6853240212036!2d-70.74232708481358!3d-34.17066808059885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96634125b03f0b29%3A0x6a2135d6e2e588b!2sAv%C3%ADcola%20Galdacano%20Rancagua!5e0!3m2!1ses-419!2scl!4v1677610000000!5m2!1ses-419!2scl" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg mb-4"></iframe>
+                    <a href="https://www.google.com/maps/place/C.+Pintor+Gustavo+Cabello+Olguin+784,+Rancagua,+O'Higgins/@-34.1408735,-70.7402818,17z/data=!3m1!4b1!4m5!3m4!1s0x966343991e3fddc9:0x9c1aa5b9e6534331!8m2!3d-34.1408735!4d-70.7377069?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="block bg-[#a06d2c] hover:bg-[#855c27] text-white font-bold py-2 px-4 rounded-full transition-colors duration-300">Cómo llegar (Google Maps)</a>
+                </div>
+            </div>
+            <!-- Rutas y Frecuencias -->
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-[#784d14] mb-4 text-center">Rutas para Mayoristas</h3>
+                <p class="text-center text-gray-600 mb-6">Llevamos la frescura de nuestros huevos directamente a tu negocio.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div>
+                        <p class="text-lg font-semibold text-[#a06d2c]">Lunes, Miércoles, Viernes</p>
+                        <p class="text-gray-700">Rancagua, Machalí, Graneros, San Francisco</p>
+                    </div>
+                    <div>
+                        <p class="text-lg font-semibold text-[#a06d2c]">Martes y Jueves</p>
+                        <p class="text-gray-700">Requínoa, Rengo, Rosario, Pelequén</p>
+                    </div>
+                    <div>
+                        <p class="text-lg font-semibold text-[#a06d2c]">Sábado</p>
+                        <p class="text-gray-700">Doñihue, Lo Miranda, Coltauco</p>
+                    </div>
+                </div>
+                <p class="text-sm text-gray-500 mt-4 text-center">Nota: despachos a otras comunas o pedidos especiales, no dude en contactarnos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios y Beneficios -->
+    <section id="testimonios" class="py-16 bg-white px-6 sm:px-10">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-4">La Opinión de Nuestros Clientes</h2>
+            <p class="text-lg text-gray-600 mb-8">La calidad y frescura que nos caracteriza, confiada por quienes nos prefieren.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-[#f7f3e8] rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"Desde que usamos los huevos de Avícola Galdacano en nuestro restaurante la calidad de nuestros platos subió. Son huevos tan frescos que nuestros clientes notan la diferencia en el sabor y en la textura."</p>
+                    <div class="text-center">
+                        <p class="font-bold text-[#784d14]">Carlos Rojas</p>
+                        <p class="text-sm text-gray-500">Dueño de Restaurante Sabor Secreto</p>
+                    </div>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="bg-[#f7f3e8] rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"Compro todos los fines de semana en el local de Rancagua. Simplemente inigualables. Son huevos de primera."</p>
+                    <div class="text-center">
+                        <p class="font-bold text-[#784d14]">Mónica Soto</p>
+                        <p class="text-sm text-gray-500">Cliente habitual, sucursal Rancagua</p>
+                    </div>
+                </div>
+                <!-- Testimonio 3 -->
+                <div class="bg-[#f7f3e8] rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"Son huevos excepcionales, con una yema muy consistente y con buen producto."</p>
+                    <div class="text-center">
+                        <p class="font-bold text-[#784d14]">José Valdivia</p>
+                        <p class="text-sm text-gray-500">Comprador mayorista</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Beneficios -->
+    <section id="beneficios" class="py-16 bg-[#f7f3e8] px-6 sm:px-10">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-[#784d14] mb-4">Un Superalimento en tu Mesa</h2>
+            <p class="text-lg text-gray-600 mb-8">Descubre por qué nuestros huevos son los alimentos más completos y nutritivos.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Beneficio 1 -->
+                <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold text-[#784d14] mb-2">Alto Contenido Proteico</h3>
+                    <p class="text-gray-700 text-center">Contiene la proteína esencial para el crecimiento muscular y el fortalecimiento del sistema inmunológico.</p>
+                </div>
+                <!-- Beneficio 2 -->
+                <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold text-[#784d14] mb-2">Rico en Nutrientes</h3>
+                    <p class="text-gray-700 text-center">Es una fuente rica de Vitaminas D, B6, B12, Selenio y Colina, fundamental para el cerebro y el sistema nervioso.</p>
+                </div>
+                <!-- Beneficio 3 -->
+                <div class="flex flex-col items-center bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold text-[#784d14] mb-2">Protege tu Visión</h3>
+                    <p class="text-gray-700 text-center">Contiene Luteína y Zeaxantina, dos antioxidantes que ayudan a prevenir la degeneración macular y las cataratas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-[#a06d2c] text-white px-6 sm:px-10">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Hablemos de Negocios</h2>
+            <p class="text-lg mb-8">¿Listo para elevar la oferta de tu cocina? Contáctanos hoy para discutir tus necesidades específicas y conocer más sobre nuestros precios.</p>
+            <form id="contact-form" class="bg-white p-8 rounded-2xl shadow-xl text-gray-800">
+                <div class="mb-4">
+                    <label for="name" class="block text-left text-sm font-medium mb-1">Nombre</label>
+                    <input type="text" id="name" name="name" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required>
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-left text-sm font-medium mb-1">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required>
+                </div>
+                <!-- Nuevo campo de teléfono -->
+                <div class="mb-4">
+                    <label for="phone" class="block text-left text-sm font-medium mb-1">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required>
+                </div>
+                <!-- Nuevo campo de Región -->
+                <div class="mb-4">
+                    <label for="region" class="block text-left text-sm font-medium mb-1">Región</label>
+                    <select id="region" name="region" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required>
+                        <option value="">Selecciona una región</option>
+                    </select>
+                </div>
+                <!-- Nuevo campo de Comuna -->
+                <div class="mb-4">
+                    <label for="comuna" class="block text-left text-sm font-medium mb-1">Comuna</label>
+                    <select id="comuna" name="comuna" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required disabled>
+                        <option value="">Selecciona una comuna</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label for="company" class="block text-left text-sm font-medium mb-1">Nombre de la Empresa</label>
+                    <input type="text" id="company" name="company" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required>
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-left text-sm font-medium mb-1">Tu Mensaje</label>
+                    <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-[#d4b281]" required></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="w-full bg-[#a06d2c] hover:bg-[#855c27] text-white font-bold py-3 px-4 rounded-full transition-colors duration-300">Enviar Mensaje</button>
+                <div id="form-message" class="mt-4 text-center font-medium"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-300 py-8 px-6 sm:px-10 text-center">
+        <p>&copy; 2024 Avícola Galdacano. Todos los derechos reservados.</p>
+        <p class="mt-2">Sirviendo calidad con orgullo desde 1960.</p>
+    </footer>
+    
+    <div id="popup-modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-lg shadow-xl p-6 w-full max-w-sm relative">
+            <button id="close-popup" class="absolute top-2 right-2 text-gray-500 hover:text-gray-800 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="text-center">
+                <img src="recursos/logonuevofinal.png" alt="Huevos Doñihue Logo" class="mx-auto h-16 mb-4">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">¡Únete a nuestra comunidad!</h3>
+                <p class="text-gray-600 text-sm mb-4">Recibe noticias, ofertas especiales y deliciosas recetas.</p>
+            </div>
+            <form id="popup-form">
+                <input type="email" id="popup-email" name="email" placeholder="tu.correo@ejemplo.com" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring focus:ring-blue-300 mb-4" required>
+                <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-2 rounded-md transition-colors">Suscribirme</button>
+            </form>
+            <div id="popup-message" class="mt-4 text-center text-sm font-medium"></div>
+        </div>
+    </section>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        setLogLevel('debug');
+
+        const form = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+        const submitBtn = document.getElementById('submit-btn');
+
+        const popupModal = document.getElementById('popup-modal');
+        const popupForm = document.getElementById('popup-form');
+        const closePopupBtn = document.getElementById('close-popup');
+        const popupMessage = document.getElementById('popup-message');
+        const popupEmailInput = document.getElementById('popup-email');
+        
+        // Carrusel elements
+        const carouselInner1 = document.getElementById('carousel-inner-1');
+        const prevBtn1 = document.getElementById('prev-btn-1');
+        const nextBtn1 = document.getElementById('next-btn-1');
+        const slides1 = carouselInner1.children;
+        const totalSlides1 = slides1.length;
+        let currentIndex1 = 0;
+        let autoSlideInterval1;
+
+        const carouselInner2 = document.getElementById('carousel-inner-2');
+        const prevBtn2 = document.getElementById('prev-btn-2');
+        const nextBtn2 = document.getElementById('next-btn-2');
+        const slides2 = carouselInner2.children;
+        const totalSlides2 = slides2.length;
+        let currentIndex2 = 0;
+        let autoSlideInterval2;
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCOsIsIPFqxAl-ZUj-uXHOoH0cKN7zDuFI",
+            authDomain: "avicola-galdacano.firebaseapp.com",
+            projectId: "avicola-galdacano",
+            storageBucket: "avicola-galdacano.firebasestorage.app",
+            messagingSenderId: "507104391346",
+            appId: "1:507104391346:web:f19673710d8b66a81ad9ab",
+            measurementId: "G-Z2VE9FT3N7"
+        };
+        
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const auth = getAuth(app);
+        
+        const chileanRegionsAndCommunes = {
+            "Región de Arica y Parinacota": [
+                "Arica", "Camarones", "Putre", "General Lagos"
+            ],
+            "Región de Tarapacá": [
+                "Iquique", "Alto Hospicio", "Pozo Almonte", "Camiña", "Colchane", "Huara", "Pica"
+            ],
+            "Región de Antofagasta": [
+                "Antofagasta", "Mejillones", "Sierra Gorda", "Taltal", "Calama", "Ollagüe", "San Pedro de Atacama", "Tocopilla", "María Elena"
+            ],
+            "Región de Atacama": [
+                "Copiapó", "Caldera", "Tierra Amarilla", "Chañaral", "Diego de Almagro", "Vallenar", "Alto del Carmen", "Freirina", "Huasco"
+            ],
+            "Región de Coquimbo": [
+                "La Serena", "Coquimbo", "Andacollo", "La Higuera", "Paiguano", "Vicuña", "Illapel", "Canela", "Los Vilos", "Salamanca", "Ovalle", "Combarbalá", "Monte Patria", "Punitaqui", "Río Hurtado"
+            ],
+            "Región de Valparaíso": [
+                "Valparaíso", "Casablanca", "Concón", "Juan Fernández", "Puchuncaví", "Quintero", "Viña del Mar", "Isla de Pascua", "Los Andes", "Calle Larga", "Pucón", "San Esteban", "Quillota", "Calera", "Hijuelas", "La Cruz", "Nogales", "San Antonio", "Algarrobo", "Cartagena", "El Quisco", "El Tabo", "Santo Domingo", "San Felipe", "Catemu", "Llaillay", "Panquehue", "Putaendo", "Santa María", "Limache", "Olmué", "Quilpué", "Villa Alemana", "Petorca", "Cabildo", "La Ligua", "Papudo", "Zapallar"
+            ],
+            "Región Metropolitana de Santiago": [
+                "Santiago", "Cerrillos", "Cerro Navia", "Conchalí", "El Bosque", "Estación Central", "Huechuraba", "Independencia", "La Cisterna", "La Florida", "La Granja", "La Pintana", "La Reina", "Las Condes", "Lo Barnechea", "Lo Espejo", "Lo Prado", "Macul", "Maipú", "Ñuñoa", "Pedro Aguirre Cerda", "Peñalolén", "Providencia", "Pudahuel", "Quilicura", "Quinta Normal", "Recoleta", "Renca", "San Joaquín", "San Miguel", "San Ramón", "Vitacura", "Puente Alto", "Pirque", "San José de Maipo", "Colina", "Lampa", "Tiltil", "San Bernardo", "Buin", "Calera de Tango", "Paine", "Melipilla", "Alhué", "Curacaví", "María Pinto", "San Pedro", "Talagante", "El Monte", "Isla de Maipo", "Padre Hurtado", "Peñaflor"
+            ],
+            "Región del Libertador General Bernardo O'Higgins": [
+                "Rancagua", "Codegua", "Coinco", "Coltauco", "Doñihue", "Graneros", "Las Cabras", "Machalí", "Malloa", "Mostazal", "Olivar", "Peumo", "Pichidegua", "Quinta de Tilcoco", "Rengo", "Requínoa", "San Vicente de Tagua Tagua", "Pichilemu", "La Estrella", "Litueche", "Marchigüe", "Navidad", "Paredones", "San Fernando", "Chépica", "Chimbarongo", "Lolol", "Nancagua", "Palmilla", "Peralillo", "Placilla", "Pumanque", "Santa Cruz"
+            ],
+            "Región del Maule": [
+                "Talca", "Constitución", "Curepto", "Empedrado", "Maule", "Pelarco", "Pencahue", "Río Claro", "San Clemente", "San Rafael", "Cauquenes", "Chanco", "Pelluhue", "Quillón", "Linares", "Colbún", "Longaví", "Parral", "Retiro", "San Javier", "Villa Alegre", "Yerbas Buenas", "Curicó", "Hualañé", "Licantén", "Molina", "Rauco", "Romeral", "Sagrada Familia", "Teno", "Vichuquén"
+            ],
+            "Región de Ñuble": [
+                "Chillán", "Bulnes", "Chillán Viejo", "Cobquecura", "Coelemu", "Coihueco", "El Carmen", "Ninhue", "Ñiquén", "Pemuco", "Pinto", "Portezuelo", "Quillón", "Quirihue", "Ránquil", "San Carlos", "San Fabián", "San Ignacio", "San Nicolás", "Treguaco", "Yungay"
+            ],
+            "Región del Biobío": [
+                "Concepción", "Coronel", "Chiguayante", "Florida", "Hualqui", "Lota", "Penco", "San Pedro de la Paz", "Santa Juana", "Talcahuano", "Tomé", "Hualpén", "Lebu", "Arauco", "Cañete", "Contulmo", "Curanilahue", "Los Álamos", "Tirúa", "Los Ángeles", "Antuco", "Cabrero", "Laja", "Mulchén", "Nacimiento", "Negrete", "Quilaco", "Quilleco", "San Rosendo", "Santa Bárbara", "Tucapel", "Yumbel", "Alto Biobío"
+            ],
+            "Región de La Araucanía": [
+                "Temuco", "Carahue", "Cholchol", "Cunco", "Curarrehue", "Freire", "Galvarino", "Gorbea", "Lautaro", "Loncoche", "Melipeuco", "Nueva Imperial", "Padre las Casas", "Perquenco", "Pitrufquén", "Pucón", "Saavedra", "Teodoro Schmidt", "Toltén", "Vilcún", "Villarrica", "Cholchol", "Angol", "Collipulli", "Curacautín", "Ercilla", "Lonquimay", "Los Sauces", "Lumaco", "Purén", "Renaico", "Traiguén", "Victoria"
+            ],
+            "Región de Los Ríos": [
+                "Valdivia", "Corral", "Lanco", "Los Lagos", "Máfil", "Mariquina", "Paillaco", "Panguipulli", "La Unión", "Futrono", "Lago Ranco", "Río Bueno"
+            ],
+            "Región de Los Lagos": [
+                "Puerto Montt", "Calbuco", "Cochamó", "Fresia", "Frutillar", "Los Muermos", "Llanquihue", "Maullín", "Puerto Varas", "Osorno", "Puerto Octay", "Purranque", "Puyehue", "Río Negro", "San Juan de la Costa", "San Pablo", "Chaitén", "Futaleufú", "Hualaihué", "Palena", "Castro", "Ancud", "Chonchi", "Curaco de Vélez", "Dalcahue", "Puqueldón", "Queilén", "Quellón", "Quemchi", "Quinchao"
+            ],
+            "Región Aisén del General Carlos Ibáñez del Campo": [
+                "Coihaique", "Lago Verde", "Aysén", "Cisnes", "Guaitecas", "Cochrane", "O'Higgins", "Tortel", "Chile Chico", "Río Ibáñez"
+            ],
+            "Región de Magallanes y de la Antártica Chilena": [
+                "Punta Arenas", "Laguna Blanca", "Río Verde", "San Gregorio", "Cabo de Hornos", "Antártica", "Porvenir", "Primavera", "Timaukel", "Puerto Natales", "Torres del Paine"
+            ]
+        };
+        
+        const handleSubmit = async (e) => {
+            e.preventDefault();
+            formMessage.textContent = 'Enviando...';
+            submitBtn.disabled = true;
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const region = document.getElementById('region').value;
+            const comuna = document.getElementById('comuna').value;
+            const company = document.getElementById('company').value;
+            const message = document.getElementById('message').value;
+
+            try {
+                const userCredential = await signInAnonymously(auth);
+                const userId = userCredential.user.uid;
+
+                await addDoc(collection(db, `contact_inquiries`), {
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    region: region,
+                    comuna: comuna,
+                    company: company,
+                    message: message,
+                    createdAt: serverTimestamp(),
+                    userId: userId
+                });
+                formMessage.textContent = '¡Gracias! Tu mensaje ha sido enviado.';
+                form.reset();
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                formMessage.textContent = 'Ocurrió un error. Por favor, inténtalo de nuevo más tarde.';
+            } finally {
+                submitBtn.disabled = false;
+            }
+        };
+
+        const handlePopupSubmit = async (e) => {
+            e.preventDefault();
+            popupMessage.textContent = 'Suscribiendo...';
+            popupForm.querySelector('button').disabled = true;
+
+            const email = popupEmailInput.value;
+
+            try {
+                const userCredential = await signInAnonymously(auth);
+                const userId = userCredential.user.uid;
+
+                await addDoc(collection(db, `newsletter_subscribers`), {
+                    email: email,
+                    createdAt: serverTimestamp(),
+                    userId: userId
+                });
+                popupMessage.textContent = '¡Gracias por suscribirte!';
+                popupEmailInput.value = '';
+                setTimeout(() => {
+                    popupModal.classList.add('hidden');
+                }, 2000);
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                popupMessage.textContent = 'Ocurrió un error. Por favor, inténtalo de nuevo.';
+            } finally {
+                popupForm.querySelector('button').disabled = false;
+            }
+        };
+
+        const populateRegions = () => {
+            const regionSelect = document.getElementById('region');
+            const sortedRegions = Object.keys(chileanRegionsAndCommunes).sort();
+            sortedRegions.forEach(region => {
+                const option = document.createElement('option');
+                option.value = region;
+                option.textContent = region;
+                regionSelect.appendChild(option);
+            });
+        };
+
+        const populateCommunes = (selectedRegion) => {
+            const comunaSelect = document.getElementById('comuna');
+            comunaSelect.innerHTML = '<option value="">Selecciona una comuna</option>';
+            if (selectedRegion && chileanRegionsAndCommunes[selectedRegion]) {
+                chileanRegionsAndCommunes[selectedRegion].sort().forEach(comuna => {
+                    const option = document.createElement('option');
+                    option.value = comuna;
+                    option.textContent = comuna;
+                    comunaSelect.appendChild(option);
+                });
+                comunaSelect.disabled = false;
+            } else {
+                comunaSelect.disabled = true;
+            }
+        };
+
+        setTimeout(() => {
+            popupModal.classList.remove('hidden');
+            popupModal.classList.add('flex');
+        }, 5000);
+        
+        // Carrusel 1 elements and functions
+        const carouselInner1 = document.getElementById('carousel-inner-1');
+        const prevBtn1 = document.getElementById('prev-btn-1');
+        const nextBtn1 = document.getElementById('next-btn-1');
+        const slides1 = carouselInner1.children;
+        const totalSlides1 = slides1.length;
+        let currentIndex1 = 0;
+        let autoSlideInterval1;
+
+        const updateCarousel1 = () => {
+            carouselInner1.style.transform = `translateX(-${currentIndex1 * 100}%)`;
+        };
+        const nextSlide1 = () => {
+            currentIndex1 = (currentIndex1 + 1) % totalSlides1;
+            updateCarousel1();
+        };
+        const prevSlide1 = () => {
+            currentIndex1 = (currentIndex1 - 1 + totalSlides1) % totalSlides1;
+            updateCarousel1();
+        };
+        const startAutoSlide1 = () => {
+            autoSlideInterval1 = setInterval(nextSlide1, 3000);
+        };
+        const stopAutoSlide1 = () => {
+            clearInterval(autoSlideInterval1);
+        };
+
+        // Carrusel 2 elements and functions
+        const carouselInner2 = document.getElementById('carousel-inner-2');
+        const prevBtn2 = document.getElementById('prev-btn-2');
+        const nextBtn2 = document.getElementById('next-btn-2');
+        const slides2 = carouselInner2.children;
+        const totalSlides2 = slides2.length;
+        let currentIndex2 = 0;
+        let autoSlideInterval2;
+        
+        const updateCarousel2 = () => {
+            carouselInner2.style.transform = `translateX(-${currentIndex2 * 100}%)`;
+        };
+        const nextSlide2 = () => {
+            currentIndex2 = (currentIndex2 + 1) % totalSlides2;
+            updateCarousel2();
+        };
+        const prevSlide2 = () => {
+            currentIndex2 = (currentIndex2 - 1 + totalSlides2) % totalSlides2;
+            updateCarousel2();
+        };
+        const startAutoSlide2 = () => {
+            autoSlideInterval2 = setInterval(nextSlide2, 3000);
+        };
+        const stopAutoSlide2 = () => {
+            clearInterval(autoSlideInterval2);
+        };
+
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Event listeners
+        form.addEventListener('submit', handleSubmit);
+        popupForm.addEventListener('submit', handlePopupSubmit);
+        closePopupBtn.addEventListener('click', () => {
+            popupModal.classList.add('hidden');
+        });
+
+        // Initialize region/comuna dropdowns
+        document.addEventListener('DOMContentLoaded', () => {
+            populateRegions();
+            const regionSelect = document.getElementById('region');
+            regionSelect.addEventListener('change', (e) => {
+                populateCommunes(e.target.value);
+            });
+            startAutoSlide1();
+            startAutoSlide2();
+        });
+
+        nextBtn1.addEventListener('click', () => {
+            stopAutoSlide1();
+            nextSlide1();
+            startAutoSlide1();
+        });
+        prevBtn1.addEventListener('click', () => {
+            stopAutoSlide1();
+            prevSlide1();
+            startAutoSlide1();
+        });
+        carouselInner1.addEventListener('mouseenter', stopAutoSlide1);
+        carouselInner1.addEventListener('mouseleave', startAutoSlide1);
+
+        nextBtn2.addEventListener('click', () => {
+            stopAutoSlide2();
+            nextSlide2();
+            startAutoSlide2();
+        });
+        prevBtn2.addEventListener('click', () => {
+            stopAutoSlide2();
+            prevSlide2();
+            startAutoSlide2();
+        });
+        carouselInner2.addEventListener('mouseenter', stopAutoSlide2);
+        carouselInner2.addEventListener('mouseleave', startAutoSlide2);
+
+    </script>
+
+</body>
+</html>
